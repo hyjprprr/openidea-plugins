@@ -1,0 +1,7 @@
+repository = "https://github.com/hyjprprr/openidea-cangjie"
+suggest = ["cjpm.toml"]
+
+[[versions]]
+version = "0.0.1"
+package = "https://github.com/hyjprprr/openidea-cangjie/releases/download/v0.0.1/hyjprprr.cangjie-language-support-0.0.1.oiplugin"
+sha256 = "b4a6690afc50d8c9bc42714662d4f25c31c2db61da2f0f6becce2b5960eb7728"
